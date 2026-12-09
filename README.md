@@ -29,4 +29,4 @@ File hashes, versions and access dates: `logs/Data_Provenance_Log.csv`.
 
 All energy values produced by this code are modelled or simulated; no hardware energy was measured.
 
-Licence: [to be chosen by the authors, e.g. MIT]. Archive: [Zenodo DOI].
+Licence: MIT (see LICENSE). Archive: https://doi.org/10.5281/zenodo.25000343.
