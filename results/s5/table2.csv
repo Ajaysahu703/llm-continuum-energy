@@ -1,0 +1,8 @@
+Dataset,Source / version,Licence,Records,Role,Split,Energy label
+"D1 Azure LLM inference trace 2024 (conv, code)","github.com/Azure/AzurePublicDataset, release dataset-llm-2024",CC-BY-4.0,"27,303,999 conv; 16,803,695 code","workload (arrivals, n_in, n_out)","days 1–4 train, day 5 validation, days 6–7 test",none (token counts)
+D1 Azure LLM inference trace 2023 (conv),"github.com/Azure/AzurePublicDataset, git 77ed9f0",CC-BY-4.0,"19,366 (1 h)",cross-year test,test only,none
+D2 BurstGPT,"github.com/HPMLL/BurstGPT, main",CC-BY-4.0,"1,404,294 (61 days)",cross-trace test,"7 evenly spaced days, test only",none
+D3 ML.ENERGY Leaderboard,"github.com/ml-energy/leaderboard, git 2bdd007",no licence file (analysed in place),"565 configs, 27 models",per-token energy calibration,leave-one-family-out,"reported (GPU, measured by the source)"
+D4 Energy-Languages,github.com/greensoftwarelab/Energy-Languages,see repository,"4,476 runs, 28 languages",time-to-energy validation,leave-one-language-out,"reported (RAPL, by the source)"
+D5 OWID energy data,"github.com/owid/energy-data, master",CC-BY-4.0,"IN, FR, DE 2025",grid carbon intensity,n/a,reported
+CPU micro-benchmark,this work (S4),this work,"34.7 M-parameter decoder, 4 threads",prefill/decode ratio r_p,n/a,measured (CPU time only)

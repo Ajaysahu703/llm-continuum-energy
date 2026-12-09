@@ -1,0 +1,927 @@
+{
+ "continuum": [
+  {
+   "grp": "S-REV",
+   "policy": "B0_cloud_L",
+   "Wh_req": 0.14458,
+   "sci": 0.11358,
+   "slo": 0.94543,
+   "Q": 0.868,
+   "edge": 0.0,
+   "fog": 0.0,
+   "cloud": 1.0
+  },
+  {
+   "grp": "S-REV",
+   "policy": "B1_carbon_greedy",
+   "Wh_req": 0.03363,
+   "sci": 0.00609,
+   "slo": 0.73857,
+   "Q": 0.74841,
+   "edge": 0.12389,
+   "fog": 0.62157,
+   "cloud": 0.25455
+  },
+  {
+   "grp": "S-REV",
+   "policy": "B1_energy_greedy_Qfloor",
+   "Wh_req": 0.03818,
+   "sci": 0.02922,
+   "slo": 1.0,
+   "Q": 0.839,
+   "edge": 0.0,
+   "fog": 0.0,
+   "cloud": 1.0
+  },
+  {
+   "grp": "S-REV",
+   "policy": "B2_LinUCB",
+   "Wh_req": 0.01548,
+   "sci": 0.00757,
+   "slo": 0.99907,
+   "Q": 0.74832,
+   "edge": 0.03025,
+   "fog": 0.1389,
+   "cloud": 0.83084
+  },
+  {
+   "grp": "S-REV",
+   "policy": "P",
+   "Wh_req": 0.0325,
+   "sci": 0.02471,
+   "slo": 1.0,
+   "Q": 0.83138,
+   "edge": 0.0,
+   "fog": 0.0,
+   "cloud": 1.0
+  },
+  {
+   "grp": "S-REV",
+   "policy": "P_defer",
+   "Wh_req": 0.03234,
+   "sci": 0.02427,
+   "slo": 1.0,
+   "Q": 0.83138,
+   "edge": 0.0,
+   "fog": 0.0,
+   "cloud": 1.0
+  },
+  {
+   "grp": "S-REV",
+   "policy": "P_defer|no_tier",
+   "Wh_req": 0.03244,
+   "sci": 0.02435,
+   "slo": 1.0,
+   "Q": 0.83155,
+   "edge": 0.0,
+   "fog": 0.0,
+   "cloud": 1.0
+  },
+  {
+   "grp": "S-REV-w",
+   "policy": "P_defer|no_tier|wC=16",
+   "Wh_req": 0.0302,
+   "sci": 0.02269,
+   "slo": 1.0,
+   "Q": 0.82758,
+   "edge": 0.0,
+   "fog": 0.0,
+   "cloud": 1.0
+  },
+  {
+   "grp": "S-REV-w",
+   "policy": "P_defer|no_tier|wC=4",
+   "Wh_req": 0.032,
+   "sci": 0.02402,
+   "slo": 1.0,
+   "Q": 0.83077,
+   "edge": 0.0,
+   "fog": 0.0,
+   "cloud": 1.0
+  },
+  {
+   "grp": "S-REV-w",
+   "policy": "P_defer|wC=16",
+   "Wh_req": 0.03593,
+   "sci": 0.02041,
+   "slo": 0.9653,
+   "Q": 0.82284,
+   "edge": 0.00242,
+   "fog": 0.10033,
+   "cloud": 0.89725
+  },
+  {
+   "grp": "S-REV-w",
+   "policy": "P_defer|wC=4",
+   "Wh_req": 0.03664,
+   "sci": 0.02326,
+   "slo": 0.99593,
+   "Q": 0.82961,
+   "edge": 0.00035,
+   "fog": 0.05639,
+   "cloud": 0.94327
+  },
+  {
+   "grp": "cloud8",
+   "policy": "B0_cloud_L",
+   "Wh_req": 0.13395,
+   "sci": 0.00967,
+   "slo": 0.13225,
+   "Q": 0.868,
+   "edge": 0.0,
+   "fog": 0.0,
+   "cloud": 1.0
+  },
+  {
+   "grp": "cloud8",
+   "policy": "B1_carbon_greedy",
+   "Wh_req": 0.01148,
+   "sci": 0.00171,
+   "slo": 1.0,
+   "Q": 0.754,
+   "edge": 0.0,
+   "fog": 0.0,
+   "cloud": 1.0
+  },
+  {
+   "grp": "cloud8",
+   "policy": "B1_energy_greedy_Qfloor",
+   "Wh_req": 0.08998,
+   "sci": 0.00687,
+   "slo": 0.51431,
+   "Q": 0.85308,
+   "edge": 0.0,
+   "fog": 0.0,
+   "cloud": 1.0
+  },
+  {
+   "grp": "cloud8",
+   "policy": "B2_LinUCB",
+   "Wh_req": 0.03325,
+   "sci": 0.00509,
+   "slo": 0.93379,
+   "Q": 0.80797,
+   "edge": 0.03794,
+   "fog": 0.02445,
+   "cloud": 0.93762
+  },
+  {
+   "grp": "cloud8",
+   "policy": "P",
+   "Wh_req": 0.06458,
+   "sci": 0.01697,
+   "slo": 0.62722,
+   "Q": 0.82787,
+   "edge": 0.02422,
+   "fog": 0.17536,
+   "cloud": 0.80042
+  },
+  {
+   "grp": "cloud8",
+   "policy": "P_defer",
+   "Wh_req": 0.06439,
+   "sci": 0.0167,
+   "slo": 0.65916,
+   "Q": 0.82796,
+   "edge": 0.02351,
+   "fog": 0.17437,
+   "cloud": 0.80212
+  },
+  {
+   "grp": "cloud8",
+   "policy": "P_defer|no_tier",
+   "Wh_req": 0.07405,
+   "sci": 0.00606,
+   "slo": 0.65562,
+   "Q": 0.845,
+   "edge": 0.0,
+   "fog": 0.0,
+   "cloud": 1.0
+  }
+ ],
+ "tier_share_main": {
+  "B0_cloud_L": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "B0_edge_S": [
+   1.0,
+   0.0,
+   0.0
+  ],
+  "B0_latency_greedy": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "B1_len_threshold": [
+   0.0,
+   0.1955,
+   0.8045
+  ],
+  "B1_energy_greedy": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "B1_energy_greedy_Qfloor": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "B1_carbon_greedy": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "B1_fixed_deferral": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "B2_LinUCB": [
+   0.0006,
+   0.0011,
+   0.9983
+  ],
+  "P": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "P_defer": [
+   0.0,
+   0.0,
+   1.0
+  ],
+  "Oracle": [
+   0.0,
+   0.0,
+   1.0
+  ]
+ },
+ "best_baseline": "B1_energy_greedy_Qfloor",
+ "eligible_baselines": [
+  "B1_energy_greedy_Qfloor"
+ ],
+ "holm_P_defer_vs_others": {
+  "Wh_req": {
+   "B0_cloud_L": [
+    1.9073486328125e-06,
+    1.9073486328125e-05
+   ],
+   "B0_edge_S": [
+    1.9073486328125e-06,
+    1.9073486328125e-05
+   ],
+   "B0_latency_greedy": [
+    1.9073486328125e-06,
+    1.9073486328125e-05
+   ],
+   "B1_len_threshold": [
+    1.9073486328125e-06,
+    1.9073486328125e-05
+   ],
+   "B1_energy_greedy": [
+    1.9073486328125e-06,
+    1.9073486328125e-05
+   ],
+   "B1_energy_greedy_Qfloor": [
+    1.9073486328125e-06,
+    1.9073486328125e-05
+   ],
+   "B1_carbon_greedy": [
+    1.9073486328125e-06,
+    1.9073486328125e-05
+   ],
+   "B1_fixed_deferral": [
+    1.9073486328125e-06,
+    1.9073486328125e-05
+   ],
+   "B2_LinUCB": [
+    0.017181396484375,
+    0.017181396484375
+   ],
+   "P": [
+    1.9073486328125e-06,
+    1.9073486328125e-05
+   ]
+  },
+  "sci": {
+   "B0_cloud_L": [
+    1.9073486328125e-06,
+    1.9073486328125e-05
+   ],
+   "B0_edge_S": [
+    1.9073486328125e-06,
+    1.9073486328125e-05
+   ],
+   "B0_latency_greedy": [
+    1.9073486328125e-06,
+    1.9073486328125e-05
+   ],
+   "B1_len_threshold": [
+    1.9073486328125e-06,
+    1.9073486328125e-05
+   ],
+   "B1_energy_greedy": [
+    1.9073486328125e-06,
+    1.9073486328125e-05
+   ],
+   "B1_energy_greedy_Qfloor": [
+    1.9073486328125e-06,
+    1.9073486328125e-05
+   ],
+   "B1_carbon_greedy": [
+    1.9073486328125e-06,
+    1.9073486328125e-05
+   ],
+   "B1_fixed_deferral": [
+    1.9073486328125e-06,
+    1.9073486328125e-05
+   ],
+   "B2_LinUCB": [
+    0.005580902099609375,
+    0.005580902099609375
+   ],
+   "P": [
+    1.9073486328125e-06,
+    1.9073486328125e-05
+   ]
+  }
+ },
+ "friedman": {
+  "Wh_req": {
+   "chi2": 197.11141678129295,
+   "p": 6.458319091101588e-37,
+   "N": 20,
+   "k": 11,
+   "mean_rank": {
+    "B0_cloud_L": 11.0,
+    "B0_edge_S": 8.0,
+    "B0_latency_greedy": 1.3,
+    "B1_len_threshold": 9.0,
+    "B1_energy_greedy": 2.35,
+    "B1_energy_greedy_Qfloor": 7.0,
+    "B1_carbon_greedy": 2.35,
+    "B1_fixed_deferral": 10.0,
+    "B2_LinUCB": 4.6,
+    "P": 5.7,
+    "P_defer": 4.7
+   },
+   "nemenyi_CD": 3.376115682259718,
+   "P_defer_vs_best_rank_gap": 2.3
+  },
+  "sci": {
+   "chi2": 196.74461256304443,
+   "p": 7.70136705007964e-37,
+   "N": 20,
+   "k": 11,
+   "mean_rank": {
+    "B0_cloud_L": 9.5,
+    "B0_edge_S": 11.0,
+    "B0_latency_greedy": 1.3,
+    "B1_len_threshold": 9.5,
+    "B1_energy_greedy": 2.35,
+    "B1_energy_greedy_Qfloor": 7.0,
+    "B1_carbon_greedy": 2.35,
+    "B1_fixed_deferral": 8.0,
+    "B2_LinUCB": 4.4,
+    "P": 5.8,
+    "P_defer": 4.8
+   },
+   "nemenyi_CD": 3.376115682259718,
+   "P_defer_vs_best_rank_gap": 2.2
+  }
+ },
+ "monte_carlo": {
+  "draws": 10000,
+  "correlation": 0.5,
+  "half_width": 0.2,
+  "reference": "B1_energy_greedy_Qfloor",
+  "energy_saving_vs_best": {
+   "median": 14.531407249464278,
+   "ci95": [
+    14.43231086270056,
+    14.640841263730518
+   ],
+   "P_le_0": 0.0
+  },
+  "sci_saving_vs_best": {
+   "median": 17.824177242648346,
+   "ci95": [
+    16.86560998981334,
+    18.784608037755902
+   ],
+   "P_le_0": 0.0
+  },
+  "energy_saving_vs_cloudL": {
+   "median": 77.44478385051791,
+   "ci95": [
+    77.35047975485486,
+    77.53122313316038
+   ]
+  },
+  "sci_saving_vs_cloudL": {
+   "median": 78.15773468852412,
+   "ci95": [
+    77.25825614405375,
+    78.97296590050024
+   ]
+  },
+  "sci_saving_vs_best_independent": {
+   "median": 17.820964692394547,
+   "ci95": [
+    16.810464488887558,
+    18.72567869712181
+   ]
+  }
+ },
+ "scenarios": {
+  "S-DE|autoscaled": {
+   "sci_saving_vs_Qfloor": 16.75152948132126,
+   "sci_saving_vs_cloudL": 78.48034470918141,
+   "energy_saving_vs_Qfloor": 14.743043231255381,
+   "wilcoxon_p_sci": 0.0078125,
+   "n": 8
+  },
+  "S-IN|autoscaled": {
+   "sci_saving_vs_Qfloor": 16.104858822162527,
+   "sci_saving_vs_cloudL": 78.11110780211969,
+   "energy_saving_vs_Qfloor": 14.743043231255381,
+   "wilcoxon_p_sci": 0.0078125,
+   "n": 8
+  },
+  "S-MIX|autoscaled": {
+   "sci_saving_vs_Qfloor": 17.837310653709494,
+   "sci_saving_vs_cloudL": 78.07448670843316,
+   "energy_saving_vs_Qfloor": 14.56925174585586,
+   "wilcoxon_p_sci": 0.0078125,
+   "n": 8
+  },
+  "S-MIX|static": {
+   "sci_saving_vs_Qfloor": 0.11670141098415465,
+   "sci_saving_vs_cloudL": 2.4480729060355255,
+   "energy_saving_vs_Qfloor": 1.0534429636987808,
+   "wilcoxon_p_sci": 0.0078125,
+   "n": 8
+  }
+ },
+ "cross": {
+  "burstgpt": {
+   "sci": {
+    "B0_cloud_L": {
+     "mean": 7.129565444912321,
+     "ci95": [
+      1.0108958820780312,
+      16.041651655353814
+     ],
+     "wilcoxon_p": 0.0001220703125,
+     "n": 14
+    },
+    "B1_len_threshold": {
+     "mean": 8.472993981542361,
+     "ci95": [
+      2.449084771164993,
+      16.878992364474552
+     ],
+     "wilcoxon_p": 0.0001220703125,
+     "n": 14
+    },
+    "B1_energy_greedy_Qfloor": {
+     "mean": 0.31854327724611625,
+     "ci95": [
+      0.019115457612566673,
+      0.7616250270940512
+     ],
+     "wilcoxon_p": 0.0001220703125,
+     "n": 14
+    }
+   },
+   "energy": {
+    "B0_cloud_L": {
+     "mean": 17.101607720772407,
+     "ci95": [
+      9.279948943322188,
+      27.936711868766206
+     ],
+     "wilcoxon_p": 0.0001220703125,
+     "n": 14
+    },
+    "B1_len_threshold": {
+     "mean": 13.94852014711265,
+     "ci95": [
+      7.150029256880219,
+      22.592918030811013
+     ],
+     "wilcoxon_p": 0.0001220703125,
+     "n": 14
+    },
+    "B1_energy_greedy_Qfloor": {
+     "mean": 0.6165954706502536,
+     "ci95": [
+      0.21086532081665155,
+      1.166700432479527
+     ],
+     "wilcoxon_p": 0.0001220703125,
+     "n": 14
+    }
+   },
+   "P_defer_slo": 1.0,
+   "P_defer_Q": 0.8324006137891539
+  },
+  "azure2023": {
+   "sci": {
+    "B0_cloud_L": {
+     "mean": 72.8682532794115,
+     "ci95": [
+      72.84359286989664,
+      72.89177663536466
+     ],
+     "wilcoxon_p": 0.0625,
+     "n": 5
+    },
+    "B1_energy_greedy_Qfloor": {
+     "mean": 10.171252873216833,
+     "ci95": [
+      10.089624516187929,
+      10.249134832504257
+     ],
+     "wilcoxon_p": 0.0625,
+     "n": 5
+    },
+    "B1_len_threshold": {
+     "mean": 72.47311156336858,
+     "ci95": [
+      72.44809200423336,
+      72.49697750910535
+     ],
+     "wilcoxon_p": 0.0625,
+     "n": 5
+    }
+   },
+   "energy": {
+    "B0_cloud_L": {
+     "mean": 75.0216266932966,
+     "ci95": [
+      75.01037017781366,
+      75.03727580686356
+     ],
+     "wilcoxon_p": 0.0625,
+     "n": 5
+    },
+    "B1_energy_greedy_Qfloor": {
+     "mean": 9.204060897042499,
+     "ci95": [
+      9.163143665093466,
+      9.260945144266927
+     ],
+     "wilcoxon_p": 0.0625,
+     "n": 5
+    },
+    "B1_len_threshold": {
+     "mean": 71.19090472420513,
+     "ci95": [
+      71.17776577631174,
+      71.20880313841624
+     ],
+     "wilcoxon_p": 0.0625,
+     "n": 5
+    }
+   },
+   "P_defer_slo": 1.0,
+   "P_defer_Q": 0.8268930083651762
+  }
+ },
+ "predictions": {
+  "P1": {
+   "test": "dynamic-energy saving of P+defer over B0 cloud-large by prompt-length bin (<256, 256-511, 512-1023, 1024-2047, >=2048 tokens)",
+   "spearman_rho": 0.7434250173326128,
+   "p": 2.5167154843125537e-06,
+   "mean_by_bin": {
+    "0": 53.48,
+    "1": 54.73,
+    "2": 70.36,
+    "3": 73.87,
+    "4": 80.55
+   },
+   "verdict": "refuted",
+   "note": "P1 predicts a larger saving for SHORT prompts, i.e. saving should fall as the bin index rises (rho < 0)."
+  },
+  "P2": {
+   "test": "carbon saved by deferral (P+defer vs P) across A in {0, 0.15, 0.3, 0.5} and window in {2, 6, 12} h",
+   "spearman_A": 0.8262822258676934,
+   "p_A": 0.000923433429028842,
+   "spearman_window": 0.4466185006315603,
+   "p_window": 0.1455282594195326,
+   "saved_g_at_A0": 0.0,
+   "table": [
+    {
+     "A": 0.5,
+     "dmax": 2,
+     "defer_n": 203572.0,
+     "defer_saved_g": 33.5019,
+     "defer_saving_pct": 0.8056
+    },
+    {
+     "A": 0.15,
+     "dmax": 12,
+     "defer_n": 327931.0,
+     "defer_saved_g": 52.7801,
+     "defer_saving_pct": 1.2469
+    },
+    {
+     "A": 0.3,
+     "dmax": 6,
+     "defer_n": 256329.0,
+     "defer_saved_g": 56.773,
+     "defer_saving_pct": 1.1885
+    },
+    {
+     "A": 0.3,
+     "dmax": 12,
+     "defer_n": 299582.0,
+     "defer_saved_g": 117.4038,
+     "defer_saving_pct": 2.029
+    },
+    {
+     "A": 0.5,
+     "dmax": 6,
+     "defer_n": 232204.0,
+     "defer_saved_g": 103.4615,
+     "defer_saving_pct": 1.7668
+    },
+    {
+     "A": 0.5,
+     "dmax": 12,
+     "defer_n": 284676.0,
+     "defer_saved_g": 202.9814,
+     "defer_saving_pct": 3.132
+    },
+    {
+     "A": 0.0,
+     "dmax": 2,
+     "defer_n": 263935.0,
+     "defer_saved_g": 0.0,
+     "defer_saving_pct": 0.4736
+    },
+    {
+     "A": 0.15,
+     "dmax": 6,
+     "defer_n": 290331.0,
+     "defer_saved_g": 22.6199,
+     "defer_saving_pct": 0.8047
+    },
+    {
+     "A": 0.0,
+     "dmax": 12,
+     "defer_n": 370252.0,
+     "defer_saved_g": 0.0,
+     "defer_saving_pct": 0.6637
+    },
+    {
+     "A": 0.0,
+     "dmax": 6,
+     "defer_n": 336270.0,
+     "defer_saved_g": 0.0,
+     "defer_saving_pct": 0.6033
+    },
+    {
+     "A": 0.15,
+     "dmax": 2,
+     "defer_n": 250220.0,
+     "defer_saved_g": 4.3973,
+     "defer_saving_pct": 0.5053
+    },
+    {
+     "A": 0.3,
+     "dmax": 2,
+     "defer_n": 228091.0,
+     "defer_saved_g": 15.9572,
+     "defer_saving_pct": 0.6145
+    }
+   ],
+   "bound_check": "saving per deferred kWh <= 2*A*Ibar by construction of the sinusoid (peak-to-trough); checked in grid_sweep.csv",
+   "verdict": "supported"
+  },
+  "P3": {
+   "test": "load x0.5-x4 on Azure conv day 6: SLO attainment and tier share",
+   "P_defer": [
+    {
+     "load": 0.5,
+     "slo": 1.0,
+     "Wh_req": 0.038883872739927994,
+     "tier_share": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "load": 1.0,
+     "slo": 1.0,
+     "Wh_req": 0.03819325637342929,
+     "tier_share": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "load": 2.0,
+     "slo": 1.0,
+     "Wh_req": 0.03784790683681705,
+     "tier_share": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "load": 4.0,
+     "slo": 1.0,
+     "Wh_req": 0.03767594684208236,
+     "tier_share": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ],
+   "Qfloor": [
+    {
+     "load": 0.5,
+     "slo": 1.0,
+     "Wh_req": 0.044888453978180996,
+     "tier_share": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "load": 1.0,
+     "slo": 1.0,
+     "Wh_req": 0.044222413493913745,
+     "tier_share": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "load": 2.0,
+     "slo": 1.0,
+     "Wh_req": 0.04387849350444952,
+     "tier_share": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "load": 4.0,
+     "slo": 1.0,
+     "Wh_req": 0.04370653350971615,
+     "tier_share": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ],
+   "cloudL": [
+    {
+     "load": 0.5,
+     "slo": 0.9866949736068363,
+     "Wh_req": 0.16978405141811004
+    },
+    {
+     "load": 1.0,
+     "slo": 0.9867375791704415,
+     "Wh_req": 0.1691792788789025
+    },
+    {
+     "load": 2.0,
+     "slo": 0.9867375791704415,
+     "Wh_req": 0.16883535888943782
+    },
+    {
+     "load": 4.0,
+     "slo": 0.9676398927233035,
+     "Wh_req": 0.16209279466819335
+    }
+   ]
+  },
+  "P4": {
+   "test": "measured CPU micro-benchmark (B = 1, FP32 and INT8): single-rate vs phase-split time model",
+   "MAPE_single": 29.683808263191064,
+   "MAPE_split": 27.955118904413833,
+   "bias_single_by_ratio": [
+    {
+     "ratio_in_out": 4.0,
+     "bias_pct": -55.19450428829996
+    },
+    {
+     "ratio_in_out": 16.0,
+     "bias_pct": 3.2247814710209317
+    },
+    {
+     "ratio_in_out": 32.0,
+     "bias_pct": -8.06076263497532
+    },
+    {
+     "ratio_in_out": 8.0,
+     "bias_pct": -42.4736736740429
+    },
+    {
+     "ratio_in_out": 4.0,
+     "bias_pct": -24.994013713658074
+    },
+    {
+     "ratio_in_out": 16.0,
+     "bias_pct": 42.072805968983026
+    },
+    {
+     "ratio_in_out": 32.0,
+     "bias_pct": 58.02639121085528
+    },
+    {
+     "ratio_in_out": 8.0,
+     "bias_pct": -3.42353314369303
+    }
+   ],
+   "note": "D3 reports no prefill/decode split, so the D3 arm of P4 cannot be run; the CPU arm uses CPU time, not energy.",
+   "sign_change": true,
+   "verdict": "supported"
+  },
+  "P5": {
+   "test": "MC (10,000 draws, correlated +-20%) on the SCI saving of P+defer vs best baseline and vs cloud-large",
+   "vs_best": {
+    "median": 17.824177242648346,
+    "ci95": [
+     16.86560998981334,
+     18.784608037755902
+    ],
+    "P_le_0": 0.0
+   },
+   "vs_cloudL": {
+    "median": 78.15773468852412,
+    "ci95": [
+     77.25825614405375,
+     78.97296590050024
+    ]
+   },
+   "verdict": "supported"
+  },
+  "P6": {
+   "test": "full joint policy vs each single-knob ablation (energy, paired over 12 units, Holm over 4)",
+   "best_single": "only_model",
+   "energy_full": 0.03274624765882031,
+   "energy_best_single": 0.03300406560281029,
+   "slo_full": 1.0,
+   "slo_best_single": 1.0,
+   "p_exact": 0.02099609375,
+   "rank_biserial": -0.7435897435897436,
+   "holm": {
+    "only_cap": 0.001953125,
+    "only_model": 0.02099609375,
+    "only_prec": 0.001953125,
+    "only_tier": 0.001953125
+   },
+   "verdict": "supported"
+  }
+ },
+ "overhead": {
+  "P_defer_us_per_req": 0.7918478340716525,
+  "P_us_per_req": 0.7636056588891742,
+  "LinUCB_us_per_req": 1.3595751291945781,
+  "note": "wall-clock of the vectorised decision step per request on the 4-vCPU cloud host (measured), excluding the length predictor"
+ },
+ "predictor_coverage": {
+  "azure_q90_mean": 0.8939751909838509,
+  "burstgpt_q90_mean": 0.5937328977400478,
+  "azure2023_q90_mean": 0.3749561086440153
+ },
+ "provenance": "all energy/carbon values simulated; D3/D4 reported vs modelled; CPU bench and decision overhead measured",
+ "hypervolume": {
+  "baselines": 0.015460040323244053,
+  "with_P_defer": 0.015530584343098381,
+  "ref": [
+   0.15241434546199853,
+   0.27929999999999994
+  ],
+  "pareto_front": [
+   "B0_cloud_L",
+   "B0_latency_greedy",
+   "B1_len_threshold",
+   "B1_energy_greedy",
+   "B1_energy_greedy_Qfloor",
+   "B1_carbon_greedy",
+   "B1_fixed_deferral",
+   "B2_LinUCB",
+   "P_defer"
+  ]
+ }
+}

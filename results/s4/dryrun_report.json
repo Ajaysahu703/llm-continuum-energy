@@ -1,0 +1,162 @@
+{
+ "roofline_calibration_eta": 1.1407012760549846,
+ "predictor_val": {
+  "coverage_q50": 0.4834160431495077,
+  "coverage_q90": 0.875056668904578,
+  "MAE_q50_tokens": 79.20215422757036,
+  "n": 4449089
+ },
+ "minutes": 1440,
+ "milp_oracle_sample_minutes": [
+  {
+   "minute": 300,
+   "requests": 2643,
+   "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "oracle_Wh_per_req": 0.022388142068408966,
+   "P_Wh_per_req": 0.022243400955434384,
+   "P_mean_Q": 0.7396121831252365,
+   "solve_s": 3.6
+  },
+  {
+   "minute": 720,
+   "requests": 3287,
+   "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "oracle_Wh_per_req": 0.020630164624742903,
+   "P_Wh_per_req": 0.020484574840669817,
+   "P_mean_Q": 0.7395847277152416,
+   "solve_s": 8.2
+  },
+  {
+   "minute": 1140,
+   "requests": 3441,
+   "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+   "oracle_Wh_per_req": 0.019830740541764945,
+   "P_Wh_per_req": 0.019701198443638622,
+   "P_mean_Q": 0.7396149375181633,
+   "solve_s": 6.4
+  }
+ ],
+ "results": [
+  {
+   "policy": "B0_cloud_L",
+   "requests": 4449089,
+   "energy_kWh": 1442.8174896871947,
+   "carbon_kg": 80.83289455767861,
+   "Wh_per_request": 0.32429503875674204,
+   "gCO2e_per_request": 0.018168414827772296,
+   "SLO_attainment": 0.9915184883916685,
+   "mean_quality": 0.7999999999999992,
+   "deferred": 0,
+   "decision_us_per_request": 0.13355460297571306,
+   "scenario": "S-MIX"
+  },
+  {
+   "policy": "B0_edge_S",
+   "requests": 4449089,
+   "energy_kWh": 1258.2266549690262,
+   "carbon_kg": 247.62024856456807,
+   "Wh_per_request": 0.282805458593664,
+   "gCO2e_per_request": 0.05565639360430148,
+   "SLO_attainment": 0.0,
+   "mean_quality": 0.659999999999999,
+   "deferred": 0,
+   "decision_us_per_request": 0.14165353131892577,
+   "scenario": "S-MIX"
+  },
+  {
+   "policy": "B0_latency_greedy",
+   "requests": 4449089,
+   "energy_kWh": 1026.7695037185294,
+   "carbon_kg": 63.65423661230433,
+   "Wh_per_request": 0.23078196541326312,
+   "gCO2e_per_request": 0.014307251801954137,
+   "SLO_attainment": 1.0,
+   "mean_quality": 0.6799999999999997,
+   "deferred": 0,
+   "decision_us_per_request": 0.17111152215607028,
+   "scenario": "S-MIX"
+  },
+  {
+   "policy": "B1_len_threshold",
+   "requests": 4449089,
+   "energy_kWh": 1421.169922536019,
+   "carbon_kg": 92.21761687956702,
+   "Wh_per_request": 0.31942942084009085,
+   "gCO2e_per_request": 0.020727303247826023,
+   "SLO_attainment": 0.9898446625814857,
+   "mean_quality": 0.7698303967396466,
+   "deferred": 0,
+   "decision_us_per_request": 0.13710536291780445,
+   "scenario": "S-MIX"
+  },
+  {
+   "policy": "B1_energy_greedy",
+   "requests": 4449089,
+   "energy_kWh": 1026.7695037185294,
+   "carbon_kg": 63.65423661230433,
+   "Wh_per_request": 0.23078196541326312,
+   "gCO2e_per_request": 0.014307251801954137,
+   "SLO_attainment": 1.0,
+   "mean_quality": 0.6799999999999997,
+   "deferred": 0,
+   "decision_us_per_request": 0.19343287715767096,
+   "scenario": "S-MIX"
+  },
+  {
+   "policy": "B1_carbon_greedy",
+   "requests": 4449089,
+   "energy_kWh": 1026.7695037185294,
+   "carbon_kg": 63.65423661230433,
+   "Wh_per_request": 0.23078196541326312,
+   "gCO2e_per_request": 0.014307251801954137,
+   "SLO_attainment": 1.0,
+   "mean_quality": 0.6799999999999997,
+   "deferred": 0,
+   "decision_us_per_request": 0.18602739414764127,
+   "scenario": "S-MIX"
+  },
+  {
+   "policy": "B1_fixed_deferral(4h)+cloud_L",
+   "requests": 4449089,
+   "energy_kWh": 1511.8797836101166,
+   "carbon_kg": 83.74463249282542,
+   "Wh_per_request": 0.3398178331811561,
+   "gCO2e_per_request": 0.018822871939137523,
+   "SLO_attainment": 0.9923636052234514,
+   "mean_quality": 0.7999999999999992,
+   "deferred": 444774,
+   "decision_us_per_request": 0.1380462532900268,
+   "scenario": "S-MIX"
+  },
+  {
+   "policy": "P",
+   "requests": 4449089,
+   "energy_kWh": 1067.3839440970853,
+   "carbon_kg": 65.34094124543942,
+   "Wh_per_request": 0.2399106747689438,
+   "gCO2e_per_request": 0.014686364162514938,
+   "SLO_attainment": 1.0,
+   "mean_quality": 0.738973584255113,
+   "deferred": 0,
+   "decision_us_per_request": 0.22056647102353852,
+   "scenario": "S-MIX"
+  },
+  {
+   "policy": "P+defer",
+   "requests": 4449089,
+   "energy_kWh": 1072.0803129538601,
+   "carbon_kg": 65.49870255168908,
+   "Wh_per_request": 0.24096625465434834,
+   "gCO2e_per_request": 0.014721823400630796,
+   "SLO_attainment": 1.0,
+   "mean_quality": 0.738973584255113,
+   "deferred": 246662,
+   "decision_us_per_request": 0.21905891588109355,
+   "scenario": "S-MIX"
+  }
+ ],
+ "_run": {
+  "wall_s": 48.0,
+  "peak_rss_GB": 2.66
+ }
+}

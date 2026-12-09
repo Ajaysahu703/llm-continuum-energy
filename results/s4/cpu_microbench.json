@@ -1,0 +1,182 @@
+{
+ "model_params_M": 34.7,
+ "threads": 4,
+ "runs": [
+  {
+   "prec": "FP32",
+   "sweep": "prompt",
+   "B": 1,
+   "n_in": 128,
+   "n_out": 32,
+   "prefill_cpu_s": 0.12268327899999987,
+   "decode_cpu_s": 0.5310829600000004,
+   "prefill_cpu_s_per_token": 0.000958463117187499,
+   "decode_cpu_s_per_token": 0.016596342500000014
+  },
+  {
+   "prec": "FP32",
+   "sweep": "prompt",
+   "B": 1,
+   "n_in": 512,
+   "n_out": 32,
+   "prefill_cpu_s": 0.39207492800000043,
+   "decode_cpu_s": 0.5727504559999996,
+   "prefill_cpu_s_per_token": 0.0007657713437500008,
+   "decode_cpu_s_per_token": 0.01789845174999999
+  },
+  {
+   "prec": "FP32",
+   "sweep": "prompt",
+   "B": 1,
+   "n_in": 1024,
+   "n_out": 32,
+   "prefill_cpu_s": 1.014552440000001,
+   "decode_cpu_s": 1.088241973999999,
+   "prefill_cpu_s_per_token": 0.000990773867187501,
+   "decode_cpu_s_per_token": 0.034007561687499965
+  },
+  {
+   "prec": "FP32",
+   "sweep": "batch",
+   "B": 1,
+   "n_in": 256,
+   "n_out": 32,
+   "prefill_cpu_s": 0.17353326499999966,
+   "decode_cpu_s": 0.7430240769999994,
+   "prefill_cpu_s_per_token": 0.0006778643164062487,
+   "decode_cpu_s_per_token": 0.02321950240624998
+  },
+  {
+   "prec": "FP32",
+   "sweep": "batch",
+   "B": 4,
+   "n_in": 256,
+   "n_out": 32,
+   "prefill_cpu_s": 0.5600138900000005,
+   "decode_cpu_s": 1.0099967690000007,
+   "prefill_cpu_s_per_token": 0.0005468885644531254,
+   "decode_cpu_s_per_token": 0.007890599757812505
+  },
+  {
+   "prec": "FP32",
+   "sweep": "batch",
+   "B": 8,
+   "n_in": 256,
+   "n_out": 32,
+   "prefill_cpu_s": 1.410348509000002,
+   "decode_cpu_s": 2.195046178000002,
+   "prefill_cpu_s_per_token": 0.0006886467329101573,
+   "decode_cpu_s_per_token": 0.008574399132812507
+  },
+  {
+   "prec": "FP32",
+   "sweep": "batch",
+   "B": 16,
+   "n_in": 256,
+   "n_out": 32,
+   "prefill_cpu_s": 3.4007874529999995,
+   "decode_cpu_s": 4.025573750999996,
+   "prefill_cpu_s_per_token": 0.000830270374267578,
+   "decode_cpu_s_per_token": 0.007862448732421867
+  },
+  {
+   "prec": "INT8-dynamic",
+   "sweep": "prompt",
+   "B": 1,
+   "n_in": 128,
+   "n_out": 32,
+   "prefill_cpu_s": 0.04944112300000114,
+   "decode_cpu_s": 0.34109197800000146,
+   "prefill_cpu_s_per_token": 0.0003862587734375089,
+   "decode_cpu_s_per_token": 0.010659124312500046
+  },
+  {
+   "prec": "INT8-dynamic",
+   "sweep": "prompt",
+   "B": 1,
+   "n_in": 512,
+   "n_out": 32,
+   "prefill_cpu_s": 0.24029146600000217,
+   "decode_cpu_s": 0.4607145340000045,
+   "prefill_cpu_s_per_token": 0.00046931926953125425,
+   "decode_cpu_s_per_token": 0.01439732918750014
+  },
+  {
+   "prec": "INT8-dynamic",
+   "sweep": "prompt",
+   "B": 1,
+   "n_in": 1024,
+   "n_out": 32,
+   "prefill_cpu_s": 0.46743513199999853,
+   "decode_cpu_s": 0.7559637780000017,
+   "prefill_cpu_s_per_token": 0.00045647962109374857,
+   "decode_cpu_s_per_token": 0.023623868062500053
+  },
+  {
+   "prec": "INT8-dynamic",
+   "sweep": "batch",
+   "B": 1,
+   "n_in": 256,
+   "n_out": 32,
+   "prefill_cpu_s": 0.1273267559999951,
+   "decode_cpu_s": 0.4186258810000041,
+   "prefill_cpu_s_per_token": 0.0004973701406249809,
+   "decode_cpu_s_per_token": 0.013082058781250128
+  },
+  {
+   "prec": "INT8-dynamic",
+   "sweep": "batch",
+   "B": 4,
+   "n_in": 256,
+   "n_out": 32,
+   "prefill_cpu_s": 0.3525986399999965,
+   "decode_cpu_s": 0.7063166570000021,
+   "prefill_cpu_s_per_token": 0.0003443346093749966,
+   "decode_cpu_s_per_token": 0.005518098882812517
+  },
+  {
+   "prec": "INT8-dynamic",
+   "sweep": "batch",
+   "B": 8,
+   "n_in": 256,
+   "n_out": 32,
+   "prefill_cpu_s": 0.5375712390000018,
+   "decode_cpu_s": 1.4639638630000036,
+   "prefill_cpu_s_per_token": 0.00026248595654296963,
+   "decode_cpu_s_per_token": 0.005718608839843764
+  },
+  {
+   "prec": "INT8-dynamic",
+   "sweep": "batch",
+   "B": 16,
+   "n_in": 256,
+   "n_out": 32,
+   "prefill_cpu_s": 1.9216324249999985,
+   "decode_cpu_s": 3.193700133000007,
+   "prefill_cpu_s_per_token": 0.00046914854125976527,
+   "decode_cpu_s_per_token": 0.006237695572265639
+  }
+ ],
+ "wall_s": 22.5,
+ "peak_rss_GB": 1.62,
+ "ratio_prefill_to_decode_per_token_FP32_B1": {
+  "128": 0.0578,
+  "512": 0.0428,
+  "1024": 0.0291
+ },
+ "decode_ms_per_token_by_batch": {
+  "FP32": {
+   "1": 23.22,
+   "4": 7.891,
+   "8": 8.574,
+   "16": 7.862
+  },
+  "INT8-dynamic": {
+   "1": 13.082,
+   "4": 5.518,
+   "8": 5.719,
+   "16": 6.238
+  }
+ },
+ "int8_speedup_decode_B1": 1.775
+}
